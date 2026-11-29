@@ -112,10 +112,10 @@ export const topGameItems: TopGameItem[] = [
         image: "./images/hobbies/games/clash-of-clans/bh-10.webp",
       },
       builderVillageImages: [
-        "./images/hobbies/games/clash-of-clans/builder-village-1.PNG",
-        "./images/hobbies/games/clash-of-clans/builder-village-2.PNG",
+        "./images/hobbies/games/clash-of-clans/builder-village-1.png",
+        "./images/hobbies/games/clash-of-clans/builder-village-2.png",
       ],
-      villageImage: "./images/hobbies/games/clash-of-clans/village.PNG",
+      villageImage: "./images/hobbies/games/clash-of-clans/village.png",
       clanName: "CCC",
       clanTag: "#2RJ9RGGY9",
       playerTag: "#2GJCJL2YU",
