@@ -16,7 +16,7 @@ const TopGamesSection = () => {
     <section className="w-full pb-12">
       <h2 className="text-2xl font-bold text-white sm:text-3xl">Top Games</h2>
       <div className="mt-6 space-y-6">
-        {topGameItems.map((game) => {
+        {[...topGameItems].sort((a, b) => a.rank - b.rank).map((game) => {
           const ranks = [
             game.currentRank && { label: "Current Rank", ...game.currentRank },
             game.highestRank && { label: "Highest Rank", ...game.highestRank },

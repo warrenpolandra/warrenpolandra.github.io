@@ -71,7 +71,7 @@ export const topGameItems: TopGameItem[] = [
     },
   },
   {
-    rank: 2,
+    rank: 3,
     title: "Apex Legends",
     logo: "./images/hobbies/games/apex-legends/apex-legends.png",
     gameUrl: "https://store.steampowered.com/app/1172470/Apex_Legends/",
@@ -96,7 +96,7 @@ export const topGameItems: TopGameItem[] = [
     },
   },
   {
-    rank: 3,
+    rank: 2,
     title: "Clash of Clans",
     logo: "./images/hobbies/games/clash-of-clans/coc-logo.png",
     gameUrl: "https://supercell.com/en/games/clashofclans/",
