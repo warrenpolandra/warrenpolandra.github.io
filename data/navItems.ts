@@ -12,6 +12,10 @@ export const navItems = [
     path: "/#research"
   },
   {
+    title: "Projects",
+    path: "/#projects"
+  },
+  {
     title: "Hobby",
     path: "/hobby"
   },

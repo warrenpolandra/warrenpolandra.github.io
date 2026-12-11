@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import HeroSection from "@/components/hero/HeroSection";
 import HobbySection from "@/components/HobbySection";
 import Navbar from "@/components/nav/Navbar";
-// import ProjectSection from "@/components/projects/ProjectSection";
+import ProjectSection from "@/components/projects/ProjectSection";
 import ResearchSection from "@/components/research/ResearchSection";
 
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
         <AboutSection />
         <EducationSection />
         <ResearchSection />
-        {/* <ProjectSection /> */}
+        <ProjectSection />
         <HobbySection />
         <EmailSection />
       </div>
